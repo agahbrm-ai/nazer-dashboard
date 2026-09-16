@@ -569,8 +569,101 @@ body.modalOpen{overflow:hidden}
 .floatingChartFilter button:hover{background:#D4EDFC}
 @media(max-width:640px){.floatingChartFilter{left:10px;right:10px;bottom:10px;max-width:none;justify-content:space-between;border-radius:14px}.floatingChartFilter span{max-width:calc(100vw - 92px);font-size:11px}.floatingChartFilter button{height:32px;min-width:34px}}
 
-</style></head><body class="executive-dashboard"><div class="app"><main class="main"><header class="executiveTop"><div class="brandBlock"><div class="heroIcon versionLogoBtn" role="button" tabindex="0" aria-label="نمایش تغییرات آخرین نسخه" title="نمایش تغییرات آخرین نسخه" onclick="openVersionModal()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openVersionModal()}"><img src="data:image/png;base64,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" alt=""></div><div class="title"><h2>داشبورد مدیریتی خروج مشتریان</h2><p>مرور سریع وضعیت خروج، دلایل اصلی و بازگشت مشتریان</p><p id="rowInfo" class="dataInfo"></p></div></div><div class="topActions"><div class="nav"><button class="active" data-tab="exit">تحلیل خروج مشتریان</button><button data-tab="offers">گزارش آفرها</button></div><div class="stamp">آخرین تاریخ دیتای بارگذاری‌شده: <b id="lastData">-</b><br>منبع: دیتابیس ناظر خروجی / Google Sheet</div></div></header><div class="filters"><div class="field multiField"><label>واحد</label><div id="fUnit" class="multiCombo" data-placeholder="همه واحدها"></div></div><div class="field multiField"><label>خوشه</label><div id="fCluster" class="multiCombo" data-placeholder="همه خوشه‌ها"></div></div><div class="field multiField"><label>هدف بررسی</label><div id="fQuestion" class="multiCombo" data-placeholder="همه اهداف بررسی"></div></div><div class="field multiField"><label>موضوعات</label><div id="fTopic" class="multiCombo" data-placeholder="همه موضوعات"></div></div><div class="field multiField"><label>کارگزاری مقصد</label><div id="fBroker" class="multiCombo" data-placeholder="همه کارگزاری‌ها"></div></div><div class="field multiField"><label>انتقال ۸۰٪</label><div id="fAsset" class="multiCombo" data-placeholder="همه وضعیت‌ها"></div></div><div class="field"><label>از تاریخ</label><div class="dateWrap"><input id="fFrom" placeholder="1404/01/01" inputmode="numeric"><button type="button" class="dateBtn" id="fFromBtn" aria-label="انتخاب تاریخ از تقویم">📅</button><input id="fFromPicker" class="dateNative" type="date"></div></div><div class="field"><label>تا تاریخ</label><div class="dateWrap"><input id="fTo" placeholder="1404/12/29" inputmode="numeric"><button type="button" class="dateBtn" id="fToBtn" aria-label="انتخاب تاریخ از تقویم">📅</button><input id="fToPicker" class="dateNative" type="date"></div></div><div class="actions"><button id="reset" class="ghost">پاک‌کردن فیلتر</button></div><div id="chartFilterChip" class="chartFilterChip"></div><div class="note">تاریخ‌ها شمسی هستند؛ مثل «1404/06/22» یا «22 شهریور». داده با Query کامل از شیت خوانده می‌شود تا فیلترهای دستی Google Sheet روی داشبورد اثر نگذارد.</div></div><section id="exit" class="tabs active"><div class="grid executiveGrid"><div class="card w12 kpiCard"><h3>◉ نتایج کلی مشارکت کاربران</h3><div id="exitKpis"></div></div><div class="card w12 priorityCard trendHeroCard"><h3>⌁ ترند خروج تعداد مشتریان - هفتگی</h3><div id="exitTrend" class="chart"></div></div><div class="card w6 priorityCard"><h3 id="goalByClusterTitle">▥ موضوعات هدف بررسی به تفکیک خوشه</h3><div class="chartModeControls"><label>مدل نمایش</label><select id="goalGroupMode"><option value="cluster">به تفکیک خوشه</option><option value="destBroker">به تفکیک کارگزاری مقصد</option></select></div><div id="reasonByCluster" class="chart"></div></div><div class="card w6 priorityCard"><h3>▤ بررسی پاسخ‌ها با تمرکز بر دلایل اصلی خروج</h3><div id="rootTable"></div></div><div class="card w4"><h3>▤ ترند فراوانی موضوعات</h3><div class="trendControls"><div id="fTrendTopic" class="multiCombo" data-placeholder="انتخاب موضوعات ترند"></div></div><div id="topReasonTrend" class="chart"></div></div><div class="card w3"><h3>▥ کارگزاری مقصد مشتریان به تفکیک خوشه</h3><div id="brokerByCluster" class="chart"></div></div><div class="card w5 clusterCard"><h3>◌ خوشه مشتریان</h3><div class="donutSplit"><div class="donutPanel"><div class="miniTitle">کل تماس‌ها</div><div id="clusterAll" class="chart"></div></div><div class="donutPanel"><div class="miniTitle">تماس موفق</div><div id="clusterSuccess" class="chart"></div></div></div></div><div class="card w3 compactInsight"><h3>◌ مشکلات تقاضای وجه از نگاه کاربران</h3><div id="cashIssue" class="chart"></div></div><div class="card w3 compactInsight"><h3>▤ سامانه نامحبوب از نگاه کاربران</h3><div id="unpopularSystem" class="chart"></div></div><div class="card w3 compactInsight"><h3>▥ دلایل نامحبوب بودن رابط کاربری سامانه معاملاتی</h3><div id="uiReasons" class="chart"></div></div><div class="card w3 compactInsight commentsCard"><h3>▦ نظرات کاربران درباره رابط کاربری سامانه معاملاتی</h3><div id="uiComments"></div></div><div class="card w7 fullTable"><h3>▦ شرح تمامی نظرات کاربران در نظرسنجی</h3><div id="allComments"></div></div><div class="card w5"><h3>▥ میانگین فاصله روزانه از تاریخ تغییر ناظر تا تماس به تفکیک نام رینگ</h3><div id="avgDelayByRing" class="chart"></div></div></div></section><section id="offers" class="tabs"><div class="grid executiveGrid"><div class="card w12 kpiCard"><h3>◉ نتایج کلی مشتریان از آغاز ارائه آفرها ۱۴۰۴/۰۶/۲۲</h3><div id="offerKpis"></div></div><div class="card w4"><h3>خدمات پیشنهاد داده شده</h3><div id="offerFreq" class="chart"></div></div><div class="card w4"><h3>▥ اعتبار هدیه پیشنهاد شده و فعال شده</h3><div id="giftPackages" class="chart"></div></div><div class="card w4"><h3>خدمات پیشنهاد شده به مشتریان برگشته</h3><div id="returnedOfferTags" class="chart"></div></div><div class="card w4"><h3>⌁ نتایج هفتگی سرمایه بازگشته: ناظر، آورده و جمع کل</h3><div id="avgCapitalByReturn" class="chart"></div></div><div class="card w4"><h3>⌁ روند هفتگی مبلغ خروج مشتریان</h3><div id="weeklyExitTrend" class="chart"></div></div><div class="card w4 capitalFlowCard"><h3>⌁ روند هفتگی ورود، خروج و اختلاف جریان سرمایه</h3><div id="weeklyCapitalFlow" class="chart"></div></div></div></section></main></div><script id="data" type="application/json">{"sheetBase":"https://docs.google.com/spreadsheets/d/e/2PACX-1vTak4jOYhzIfljnnt5pKadfEGJTbalk1No3dPALy56m-iXMcVkIfyyfhhcM73VeSpX6nHPuIyRJwzl-/pub"}</script><script>
-window.__dashboardVersion='v140_weekly_charts_interactive_floating_filter';
+
+
+/* v142 - Branch vs Virtual Desk comparison tab: compact KPI cards + smooth zero-filled trends */
+.comparisonIntro{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;padding:9px 11px;border:1px solid #CED4ED;border-radius:12px;background:linear-gradient(180deg,#fff,#F8FBFE);color:#39457A;font-size:11px;line-height:1.8}
+.comparisonIntro b{color:#00549A}
+.comparisonUnits{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.comparisonUnitPanel{border:1px solid #CED4ED;border-radius:13px;background:#fff;padding:8px;min-width:0;box-shadow:0 8px 22px rgba(0,84,154,.06)}
+.comparisonUnitTitle{display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:800;color:#163575;margin-bottom:7px;padding-bottom:6px;border-bottom:1px solid #EDF3F8;text-align:center;flex-wrap:wrap}
+.comparisonUnitTitle .unitDot{width:9px;height:9px;border-radius:999px;display:inline-block;margin-left:5px;vertical-align:-1px}
+.comparisonUnitTitle .unitSuccess{font-size:9px;color:#667085;font-weight:400}
+.comparisonKpiGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.compareKpi{position:relative;overflow:hidden;min-height:76px;border:1px solid #D8E1EE;border-radius:11px;background:linear-gradient(180deg,#fff,#F8FBFE);padding:9px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.compareKpi:before{content:'';position:absolute;right:0;top:0;bottom:0;width:4px;background:var(--compare-accent,#00549A)}
+.compareKpi .v{direction:ltr;text-align:center;color:#00549A;font-size:20px;font-weight:800;line-height:1.25;margin-bottom:4px;width:100%}
+.compareKpi .v .moneyRial{display:inline-flex;flex-direction:row;align-items:baseline;justify-content:center;gap:5px;direction:ltr;unicode-bidi:isolate}
+.compareKpi .v .rialUnit{font-family:Tahoma,Arial,sans-serif;font-size:10.5px;font-weight:700;direction:rtl;unicode-bidi:isolate;display:inline-block;vertical-align:baseline}
+.compareKpi .v .rialNumber{font-family:Tahoma,Arial,sans-serif;font-size:20px;font-weight:800;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.compareKpi .l{font-size:10.5px;color:#39457A;font-weight:700;line-height:1.45;text-align:center;width:100%}
+.compareKpi .d{font-size:9px;color:#667085;line-height:1.5;margin-top:3px;text-align:center;width:100%}
+.comparisonChartControls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 7px}
+.comparisonChartControls .chart-title-note{margin:0;flex:1 1 280px;line-height:1.7}
+.comparisonChartControls select{height:31px;border:1px solid #CCD8E6;border-radius:8px;background:#FBFDFF;padding:0 9px;font-family:Tahoma;font-size:10.5px;color:#334155;cursor:pointer}
+#captureRateTrend.chart,#capturePerCapitaTrend.chart{height:370px!important;min-height:370px!important;padding:10px 10px 8px!important;overflow:hidden}
+.comparisonLegend{display:flex;gap:8px 16px;justify-content:center;align-items:center;flex-wrap:wrap;margin:0 0 5px}
+.comparisonLegend span{font-size:10px;color:#475467;background:#F8FAFC;border:1px solid #E6EDF5;border-radius:999px;padding:3px 7px}
+.comparisonLegend i{display:inline-block;width:9px;height:9px;border-radius:999px;margin-left:5px;vertical-align:-1px}
+.comparisonLegend span{cursor:pointer;user-select:none;transition:opacity .16s ease,transform .16s ease,background .16s ease}
+.comparisonLegend span:hover{transform:translateY(-1px);background:#EEF6FC}
+.comparisonLegend span.isOff{opacity:.38;background:#F8FAFC;text-decoration:line-through}
+.comparisonLegend span.isOff i{filter:grayscale(1)}
+.comparisonPoint{cursor:pointer;transition:r .14s ease,stroke-width .14s ease,opacity .14s ease}
+.comparisonPoint:hover{r:5.4px;stroke-width:2px}
+.comparisonChartHint{text-align:center;color:#667085;font-size:10px;margin:-1px 0 5px}
+.comparisonDetailPanel{margin:6px 8px 0;padding:10px 12px;border:1px solid #D8E1EE;border-radius:10px;background:linear-gradient(180deg,#fff,#F7FAFE);font-family:Tahoma,Arial,sans-serif;color:#334155;line-height:1.9}
+.comparisonDetailHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:5px;font-size:12px;font-weight:700;color:#223344}
+.comparisonDetailHead button{border:0;background:#EEF5FB;color:#00549A;border-radius:7px;width:24px;height:24px;cursor:pointer;font-family:Tahoma,Arial,sans-serif;font-weight:700}
+.comparisonDetailGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.comparisonDetailItem{border:1px solid #E6EDF5;background:#fff;border-radius:8px;padding:7px;text-align:center}
+.comparisonDetailItem .k{display:block;font-size:10px;color:#667085;margin-bottom:2px}
+.comparisonDetailItem .v{display:block;font-size:12px;font-weight:700;color:#00549A;direction:ltr}
+@media(max-width:700px){.comparisonDetailGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.executive-dashboard .nav{grid-template-columns:repeat(3,1fr)}.comparisonUnits{grid-template-columns:1fr}.comparisonKpiGrid{grid-template-columns:repeat(4,minmax(0,1fr))}#captureRateTrend.chart,#capturePerCapitaTrend.chart{height:330px!important;min-height:330px!important}}
+@media(max-width:700px){.comparisonKpiGrid{grid-template-columns:1fr 1fr}.compareKpi{min-height:76px;padding:8px}.compareKpi .v{font-size:18px}.comparisonIntro{font-size:10px}#captureRateTrend.chart,#capturePerCapitaTrend.chart{height:300px!important;min-height:300px!important}}
+@media(max-width:520px){.executive-dashboard .nav{grid-template-columns:1fr 1fr}.executive-dashboard .nav button[data-tab="comparison"]{grid-column:1/-1}.comparisonUnits{gap:7px}.comparisonUnitPanel{padding:8px}.comparisonKpiGrid{grid-template-columns:1fr 1fr}.compareKpi .v{font-size:17px}.compareKpi .l{font-size:9.5px}.compareKpi .d{font-size:8.5px}}
+
+
+/* v145 - Google Sheet dashboard update status warning */
+.dashboardUpdateWarning{display:none;align-items:center;justify-content:center;gap:9px;width:100%;margin:0 0 10px;padding:10px 14px;border:1px solid #F2C94C;border-radius:12px;background:linear-gradient(180deg,#FFF9DC,#FFF3B8);color:#7A4B00;box-shadow:0 8px 20px rgba(122,75,0,.08);font-family:Tahoma,Arial,sans-serif;font-size:12px;font-weight:700;line-height:1.8;text-align:center}
+.dashboardUpdateWarning.active{display:flex}
+.dashboardUpdateWarning.readError{display:flex;border-color:#F4B4B8;background:linear-gradient(180deg,#FFF7F7,#FFECEC);color:#8B1E28;box-shadow:0 8px 20px rgba(139,30,40,.07)}
+.dashboardUpdateWarning.readError .updateWarningIcon{background:#F7C8CB;color:#8B1E28}
+.dashboardUpdateWarning .updateWarningIcon{display:inline-grid;place-items:center;flex:0 0 auto;width:22px;height:22px;border-radius:999px;background:#FFCE2E;color:#6B4200;font-size:14px;font-weight:900}
+@media(max-width:640px){.dashboardUpdateWarning{font-size:11px;padding:9px 10px;border-radius:10px;margin-bottom:8px}.dashboardUpdateWarning .updateWarningIcon{width:20px;height:20px;font-size:12px}}
+
+
+/* v152 - unified dashboard typography for headings and chart text */
+.executive-dashboard,
+.executive-dashboard .title,
+.executive-dashboard .title h2,
+.executive-dashboard .card h3,
+.executive-dashboard .miniTitle,
+.executive-dashboard .comparisonUnitTitle,
+.executive-dashboard .comparisonIntro,
+.executive-dashboard .compareKpi,
+.executive-dashboard .compareKpi .v,
+.executive-dashboard .compareKpi .l,
+.executive-dashboard .compareKpi .d,
+.executive-dashboard .compareKpi .rialUnit,
+.executive-dashboard .compareKpi .rialNumber,
+.executive-dashboard .chart,
+.executive-dashboard .chart *,
+.executive-dashboard .chartLegend,
+.executive-dashboard .chartLegend *,
+.executive-dashboard .comparisonLegend,
+.executive-dashboard .comparisonLegend *,
+.executive-dashboard .chart-title-note,
+.executive-dashboard .axisText,
+.executive-dashboard .barText,
+.executive-dashboard .pieLabel,
+.executive-dashboard .prettySlicePct,
+.executive-dashboard .prettyOuterPct,
+.executive-dashboard .stackedRowLabel,
+.executive-dashboard .stackedRowTotal,
+.executive-dashboard .stackedAxisTick,
+.executive-dashboard .stackedAxisTitleHtml,
+.executive-dashboard svg text {
+  font-family:Tahoma,Arial,sans-serif!important;
+}
+.executive-dashboard .comparisonChartControls select,
+.executive-dashboard .chartModeControls select,
+.executive-dashboard .trendControls select {
+  font-family:Tahoma,Arial,sans-serif!important;
+}
+</style></head><body class="executive-dashboard"><div class="app"><main class="main"><header class="executiveTop"><div class="brandBlock"><div class="heroIcon versionLogoBtn" role="button" tabindex="0" aria-label="نمایش تغییرات آخرین نسخه" title="نمایش تغییرات آخرین نسخه" onclick="openVersionModal()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openVersionModal()}"><img src="data:image/png;base64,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" alt=""></div><div class="title"><h2>داشبورد مدیریتی خروج مشتریان</h2><p>مرور سریع وضعیت خروج، دلایل اصلی و بازگشت مشتریان</p><p id="rowInfo" class="dataInfo"></p></div></div><div class="topActions"><div class="nav"><button class="active" data-tab="exit">تحلیل خروج مشتریان</button><button data-tab="offers">گزارش آفرها</button><button data-tab="comparison">گزارش به تفکیک واحد</button></div><div class="stamp">آخرین تاریخ دیتای بارگذاری‌شده: <b id="lastData">-</b><br>منبع: دیتابیس ناظر خروجی / Google Sheet</div></div></header><div class="filters"><div class="field multiField"><label>واحد</label><div id="fUnit" class="multiCombo" data-placeholder="همه واحدها"></div></div><div class="field multiField"><label>خوشه</label><div id="fCluster" class="multiCombo" data-placeholder="همه خوشه‌ها"></div></div><div class="field multiField"><label>هدف بررسی</label><div id="fQuestion" class="multiCombo" data-placeholder="همه اهداف بررسی"></div></div><div class="field multiField"><label>موضوعات</label><div id="fTopic" class="multiCombo" data-placeholder="همه موضوعات"></div></div><div class="field multiField"><label>کارگزاری مقصد</label><div id="fBroker" class="multiCombo" data-placeholder="همه کارگزاری‌ها"></div></div><div class="field multiField"><label>انتقال ۸۰٪</label><div id="fAsset" class="multiCombo" data-placeholder="همه وضعیت‌ها"></div></div><div class="field"><label>از تاریخ</label><div class="dateWrap"><input id="fFrom" placeholder="1404/01/01" inputmode="numeric"><button type="button" class="dateBtn" id="fFromBtn" aria-label="انتخاب تاریخ از تقویم">📅</button><input id="fFromPicker" class="dateNative" type="date"></div></div><div class="field"><label>تا تاریخ</label><div class="dateWrap"><input id="fTo" placeholder="1404/12/29" inputmode="numeric"><button type="button" class="dateBtn" id="fToBtn" aria-label="انتخاب تاریخ از تقویم">📅</button><input id="fToPicker" class="dateNative" type="date"></div></div><div class="actions"><button id="reset" class="ghost">پاک‌کردن فیلتر</button></div><div id="chartFilterChip" class="chartFilterChip"></div><div class="note">تاریخ‌ها شمسی هستند؛ مثل «1404/06/22» یا «22 شهریور». داده با Query کامل از شیت خوانده می‌شود تا فیلترهای دستی Google Sheet روی داشبورد اثر نگذارد.</div></div><section id="exit" class="tabs active"><div class="grid executiveGrid"><div class="card w12 kpiCard"><h3>◉ نتایج کلی مشارکت کاربران</h3><div id="exitKpis"></div></div><div class="card w12 priorityCard trendHeroCard"><h3>⌁ ترند خروج تعداد مشتریان - هفتگی</h3><div id="exitTrend" class="chart"></div></div><div class="card w6 priorityCard"><h3 id="goalByClusterTitle">▥ موضوعات هدف بررسی به تفکیک خوشه</h3><div class="chartModeControls"><label>مدل نمایش</label><select id="goalGroupMode"><option value="cluster">به تفکیک خوشه</option><option value="destBroker">به تفکیک کارگزاری مقصد</option></select></div><div id="reasonByCluster" class="chart"></div></div><div class="card w6 priorityCard"><h3>▤ بررسی پاسخ‌ها با تمرکز بر دلایل اصلی خروج</h3><div id="rootTable"></div></div><div class="card w4"><h3>▤ ترند فراوانی موضوعات</h3><div class="trendControls"><div id="fTrendTopic" class="multiCombo" data-placeholder="انتخاب موضوعات ترند"></div></div><div id="topReasonTrend" class="chart"></div></div><div class="card w3"><h3>▥ کارگزاری مقصد مشتریان به تفکیک خوشه</h3><div id="brokerByCluster" class="chart"></div></div><div class="card w5 clusterCard"><h3>◌ خوشه مشتریان</h3><div class="donutSplit"><div class="donutPanel"><div class="miniTitle">کل تماس‌ها</div><div id="clusterAll" class="chart"></div></div><div class="donutPanel"><div class="miniTitle">تماس موفق</div><div id="clusterSuccess" class="chart"></div></div></div></div><div class="card w3 compactInsight"><h3>◌ مشکلات تقاضای وجه از نگاه کاربران</h3><div id="cashIssue" class="chart"></div></div><div class="card w3 compactInsight"><h3>▤ سامانه نامحبوب از نگاه کاربران</h3><div id="unpopularSystem" class="chart"></div></div><div class="card w3 compactInsight"><h3>▥ دلایل نامحبوب بودن رابط کاربری سامانه معاملاتی</h3><div id="uiReasons" class="chart"></div></div><div class="card w3 compactInsight commentsCard"><h3>▦ نظرات کاربران درباره رابط کاربری سامانه معاملاتی</h3><div id="uiComments"></div></div><div class="card w7 fullTable"><h3>▦ شرح تمامی نظرات کاربران در نظرسنجی</h3><div id="allComments"></div></div><div class="card w5"><h3>▥ میانگین فاصله روزانه از تاریخ تغییر ناظر تا تماس به تفکیک نام رینگ</h3><div id="avgDelayByRing" class="chart"></div></div></div></section><section id="offers" class="tabs"><div class="grid executiveGrid"><div class="card w12 kpiCard"><h3>◉ نتایج کلی مشتریان از آغاز ارائه آفرها ۱۴۰۴/۰۶/۲۲</h3><div id="offerKpis"></div></div><div class="card w4"><h3>خدمات پیشنهاد داده شده</h3><div id="offerFreq" class="chart"></div></div><div class="card w4"><h3>▥ اعتبار هدیه پیشنهاد شده و فعال شده</h3><div id="giftPackages" class="chart"></div></div><div class="card w4"><h3>خدمات پیشنهاد شده به مشتریان برگشته</h3><div id="returnedOfferTags" class="chart"></div></div><div class="card w4"><h3>⌁ نتایج هفتگی سرمایه بازگشته: ناظر، آورده و جمع کل</h3><div id="avgCapitalByReturn" class="chart"></div></div><div class="card w4"><h3>⌁ روند هفتگی مبلغ خروج مشتریان</h3><div id="weeklyExitTrend" class="chart"></div></div><div class="card w4 capitalFlowCard"><h3>⌁ روند هفتگی ورود، خروج و اختلاف جریان سرمایه</h3><div id="weeklyCapitalFlow" class="chart"></div></div></div></section><section id="comparison" class="tabs"><div class="comparisonIntro"><span><b>مقایسه عملکرد شعب و سرویس‌دسک مجازی</b> — نرخ جذب = تعداد مشتری بازگشته ÷ تعداد تماس موفق؛ سرانه جذب = مجموع سرمایه برگشته ÷ تعداد مشتری برگشته.</span><span>مبلغ‌ها در این تب بر مبنای «جمع کل دارایی آورده» محاسبه می‌شوند؛ مبنای زمانی این تب از ۱۴۰۴/۰۶/۲۲ به بعد است.</span></div><div class="grid executiveGrid"><div class="card w12 kpiCard"><h3>◉ شاخص‌های مقایسه‌ای جذب</h3><div id="unitComparisonKpis"></div></div><div class="card w6"><h3>⌁ ترند نرخ برگشت مشتری</h3><div class="comparisonChartControls"><div class="chart-title-note">مقایسه نرخ جذب شعب و سرویس‌دسک مجازی در بازه‌های زمانی.</div><select id="captureRateMode" aria-label="نوع نمایش ترند نرخ برگشت مشتری" onchange="renderUnitComparison()"><option value="weekly">هفتگی</option><option value="monthly" selected>ماهانه</option></select></div><div id="captureRateTrend" class="chart"></div></div><div class="card w6"><h3>⌁ ترند سرانه سرمایه بازگشته</h3><div class="comparisonChartControls"><div class="chart-title-note">مجموع سرمایه برگشته هر بازه ÷ تعداد مشتری برگشته همان واحد در همان بازه.</div><select id="capturePerCapitaMode" aria-label="نوع نمایش ترند سرانه سرمایه بازگشته" onchange="renderUnitComparison()"><option value="weekly">هفتگی</option><option value="monthly" selected>ماهانه</option></select></div><div id="capturePerCapitaTrend" class="chart"></div></div></div></section></main></div><script id="data" type="application/json">{"sheetBase":"https://docs.google.com/spreadsheets/d/e/2PACX-1vTak4jOYhzIfljnnt5pKadfEGJTbalk1No3dPALy56m-iXMcVkIfyyfhhcM73VeSpX6nHPuIyRJwzl-/pub"}</script><script>
+window.__dashboardVersion='v163_interactive_comparison_charts';
 let DATA=Object.assign({calls:[],surveys:[],gifts:[],tags:[]}, JSON.parse(document.getElementById('data').textContent));
 const BACKUP_DATA=JSON.parse(JSON.stringify(DATA));
 const LIVE_SHEET_ID="1D98636kUZuIQW51hSLFXmoQn9-4ymi9mQFDSP_h4TKg";
@@ -2168,6 +2261,7 @@ function renderMulti(id,open=false){
 }
 function refreshAfterMultiChange(id){
   if(id==='fTrendTopic') window.TREND_TOPIC_MANUAL=true;
+  if(id==='fUnit') window.COMPARISON_POINT_UNIT_FILTER=null;
   if(['fQuestion','fUnit','fCluster','fBroker'].includes(id)){
     refreshTopicOptionsByCurrentFilters();
   }
@@ -2303,8 +2397,13 @@ function uniqueReturnedWithOfferCustomers(surv){
   return n;
 }
 
+// v158 - Exit analysis: count every valid returned survey row; do not unique by customer/code.
 function returnedCountByBroughtCapital(surv){
-  return returnedCustomerCodeSet(surv).size;
+  return (surv||[]).filter(isReturnedRow).length;
+}
+// v156 - Offer report: count every valid returned survey row; do not unique by customer/code.
+function returnedRowCountForOffers(surv){
+  return (surv||[]).filter(isReturnedRow).length;
 }
 
 function answeredUsersFromCalls(calls){
@@ -2316,11 +2415,8 @@ function answeredUsersFromCalls(calls){
 }
 
 function successfulUsersFromCalls(calls){
-  return new Set((calls||[])
-    .filter(r=>norm(r.resultType)==='موفق')
-    .map(r=>norm(r.rawCodeHKey||r.rawCodeH||r.code))
-    .filter(x=>x&&x!='نامشخص')
-  ).size;
+  // v160 - تعداد تماس موفق در گزارش آفرها بر مبنای تعداد ردیف‌های موفق است و یونیک نمی‌شود.
+  return (calls||[]).filter(r=>norm(r.resultType)==='موفق').length;
 }
 
 function rawExitUsersFromCalls(calls){
@@ -2360,7 +2456,345 @@ function renderGoalByClusterChart(surv){
   stacked('reasonByCluster',surv,r=>selectedTopicTags(topicTagsForQuestions(r,cfg.qs)),groupField);
 }
 
+
+
+/* v141 - Branch vs Virtual Desk comparison logic */
+const COMPARISON_UNITS=['شعب','سرویس دسک مجازی'];
+const COMPARISON_COLORS={'شعب':'#00549A','سرویس دسک مجازی':'#34A49A'};
+function comparisonUnit(v){
+  let x=norm(v);
+  if(x==='سرویس دسک مجازی' || x.includes('سرویس دسک مجازی')) return 'سرویس دسک مجازی';
+  if(x==='شعب' || x.includes('شعب')) return 'شعب';
+  return 'نامشخص';
+}
+function comparisonCustomerKey(r,idx=0){
+  let c=norm(r&&r.code).replace(/\.0$/,'');
+  if(c&&c!=='نامشخص') return 'c:'+c;
+  let sid=norm(r&&r.surveyId);
+  if(sid&&sid!=='نامشخص') return 's:'+sid;
+  return 'row:'+idx;
+}
+function comparisonRowCapital(r){
+  let total=Number(r&&r.broughtCapital)||0;
+  if(total>0) return total;
+  return Math.max(0,(Number(r&&r.observerAsset)||0)+(Number(r&&r.cashTradeAmount)||0));
+}
+function comparisonIsReturnedRow(r){
+  return !!r && (isReturnedStatus(r.comparisonReturnStatus||r.returnStatus) || comparisonRowCapital(r)>0);
+}
+function monthFromJalali(d){
+  let m=jalaliClean(d).match(/(\d{4})\/(\d{2})\/(\d{2})/);
+  return m?`${m[1]}/${m[2]}`:'نامشخص';
+}
+function comparisonPeriodKey(d,mode){
+  return mode==='monthly'?monthFromJalali(d):weekFromJalali(d);
+}
+// v159 - the comparison tab must always compare BOTH units and must never use data before 1404/06/22.
+// The global "unit" filter is intentionally ignored here, while all other active filters remain in force.
+const COMPARISON_START_DATE='1404/06/22';
+function comparisonFilters(){
+  let pointUnit=window.COMPARISON_POINT_UNIT_FILTER||'';
+  let f={...getFilters(),unit:pointUnit?[pointUnit]:[]};
+  const minSerial=jalaliSerial(COMPARISON_START_DATE);
+  const fromSerial=f.from?jalaliSerial(f.from):null;
+  // 1404/06/22 is a hard minimum. A later user-selected start date still takes precedence.
+  if(fromSerial==null || (minSerial!=null && fromSerial<minSerial)) f.from=COMPARISON_START_DATE;
+  return f;
+}
+function comparisonFilterSurveys(){
+  let f=comparisonFilters();
+  let qFilter=f.question||[];
+  return DATA.surveys.filter(r=>{
+    let qTags=topicTagsForQuestions(r,qFilter);
+    return anySelected(f.unit,r.unit)&&
+      anyClusterSelected(f.cluster,r)&&
+      anyTagSelected(f.broker,brokerTags(r))&&
+      surveyHasSelectedQuestion(r,qFilter)&&
+      anyTagSelectedExact(f.topic,qTags)&&
+      passesAssetCodeFilter(r,f)&&
+      inDate(r.date||r.callDate||'',f)&&
+      passesChartFilters(r);
+  });
+}
+// v162 - یک منبع مشترک برای تماس‌های مبنای گزارش آفرها و گزارش به تفکیک واحد.
+// این تابع عمداً فیلتر «واحد» را نادیده می‌گیرد تا جمع شعب + سرویس‌دسک دقیقاً با KPI تماس موفق آفرها هم‌مبنا باشد.
+// حداقل تاریخ 1404/06/22 و فیلترهای مبتنی بر خود تماس (خوشه، انتقال 80٪، تاریخ و فیلتر کلیکی) در هر دو سمت یکسان‌اند.
+function sharedComparisonCallRows(){
+  let f=comparisonFilters();
+  return DATA.calls.filter(r=>
+    anySelected(f.unit,r.unit)&&
+    anyClusterSelected(f.cluster,r)&&
+    anySelected(f.asset,r.asset80)&&
+    inDate(r.date||'',f)&&
+    passesChartFilters(r)
+  );
+}
+function sharedSuccessfulCallRows(){
+  return sharedComparisonCallRows().filter(r=>r.success);
+}
+function comparisonFilterCalls(){
+  return sharedComparisonCallRows();
+}
+// v155 - comparison tab counts every qualifying return row; no customer/survey unique-deduplication is applied here.
+function comparisonStats(calls,surv){
+  let out={};
+  COMPARISON_UNITS.forEach(u=>out[u]={successCalls:0,returned:0,capital:0});
+  (calls||[]).forEach(r=>{
+    let u=comparisonUnit(r.unit);
+    if(!out[u] || !r.success) return;
+    out[u].successCalls++;
+  });
+  (surv||[]).forEach((r,idx)=>{
+    let u=comparisonUnit(r.unit);
+    if(!out[u]) return;
+    if(comparisonIsReturnedRow(r)) out[u].returned++;
+    out[u].capital+=comparisonRowCapital(r);
+  });
+  COMPARISON_UNITS.forEach(u=>{
+    let x=out[u];
+    x.captured=x.returned;
+    x.rate=x.successCalls?(x.captured/x.successCalls)*100:0;
+    x.perCapita=x.captured?x.capital/x.captured:0;
+  });
+  return out;
+}
+function comparisonMoneyBillion(v,decimals=2){
+  let n=(Number(v)||0)/1e9;
+  return n.toLocaleString('en-US',{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
+}
+function comparisonMoneyRial(v){
+  let n=Math.round(Number(v)||0);
+  return `<span class="moneyRial"><span class="rialUnit">ریال</span><span class="rialNumber">${n.toLocaleString('en-US')}</span></span>`;
+}
+function comparisonKpisHTML(stats){
+  return `<div class="comparisonUnits">${COMPARISON_UNITS.map(u=>{
+    let x=stats[u]||{successCalls:0,captured:0,capital:0,rate:0,perCapita:0};
+    let color=COMPARISON_COLORS[u];
+    return `<div class="comparisonUnitPanel" style="--compare-accent:${color}"><div class="comparisonUnitTitle"><span><i class="unitDot" style="background:${color}"></i>${esc(u)}</span><span class="unitSuccess">تماس موفق: ${fmt(x.successCalls)}</span></div><div class="comparisonKpiGrid">
+      <div class="compareKpi"><div class="v">${fmt(x.captured)}</div><div class="l">تعداد جذب</div><div class="d">تعداد رکوردهای بازگشت این واحد (بدون یونیک‌سازی)</div></div>
+      <div class="compareKpi"><div class="v">${x.rate.toFixed(1)}%</div><div class="l">نرخ جذب</div><div class="d">${fmt(x.captured)} مشتری بازگشته ÷ ${fmt(x.successCalls)} تماس موفق</div></div>
+      <div class="compareKpi"><div class="v">${comparisonMoneyRial(x.capital)}</div><div class="l">سرمایه جذب‌شده</div><div class="d">مجموع «جمع کل دارایی آورده» به ریال</div></div>
+      <div class="compareKpi"><div class="v">${comparisonMoneyRial(x.perCapita)}</div><div class="l">سرانه جذب</div><div class="d">مجموع سرمایه برگشته ÷ تعداد مشتری برگشته</div></div>
+    </div></div>`;
+  }).join('')}</div>`;
+}
+function comparisonJalaliDayFromDoy(y,doy){
+  let days=[31,31,31,31,31,31,30,30,30,30,30,29], m=1, d=Math.max(1,Math.min(365,Number(doy)||1));
+  while(m<=12 && d>days[m-1]){d-=days[m-1];m++}
+  return `${y}/${String(m).padStart(2,'0')}/${String(d).padStart(2,'0')}`;
+}
+function comparisonContinuousPeriods(keys,mode){
+  let clean=(keys||[]).filter(k=>k&&k!=='نامشخص').sort((a,b)=>a.localeCompare(b,'fa'));
+  if(!clean.length) return [];
+  if(mode==='monthly'){
+    let a=clean[0].match(/(\d{4})\/(\d{2})/), z=clean.at(-1).match(/(\d{4})\/(\d{2})/);
+    if(!a||!z) return clean;
+    let y=+a[1],m=+a[2], ey=+z[1],em=+z[2], out=[];
+    while(y<ey || (y===ey&&m<=em)){
+      out.push(`${y}/${String(m).padStart(2,'0')}`); m++; if(m>12){m=1;y++}
+      if(out.length>240) break;
+    }
+    return out;
+  }
+  let start=(clean[0].split(' تا ')[0]||'').match(/(\d{4})\/(\d{2})\/(\d{2})/);
+  let end=(clean.at(-1).split(' تا ')[0]||'').match(/(\d{4})\/(\d{2})\/(\d{2})/);
+  if(!start||!end) return clean;
+  let startSerial=jalaliSerial(`${start[1]}/${start[2]}/${start[3]}`), endSerial=jalaliSerial(`${end[1]}/${end[2]}/${end[3]}`), out=[];
+  for(let y=+start[1];y<=+end[1];y++){
+    for(let doy=1;doy<=365;doy+=7){
+      let date=comparisonJalaliDayFromDoy(y,doy), serial=jalaliSerial(date);
+      if(serial<startSerial||serial>endSerial) continue;
+      out.push(weekFromJalali(date));
+    }
+  }
+  return out.length?out:clean;
+}
+function comparisonTrendData(calls,surv,mode,metric){
+  let buckets={};
+  function bucket(k){
+    if(!buckets[k]){
+      buckets[k]={};
+      COMPARISON_UNITS.forEach(u=>buckets[k][u]={success:0,returned:0,capital:0});
+    }
+    return buckets[k];
+  }
+  (calls||[]).forEach(r=>{
+    if(!r.success) return;
+    let u=comparisonUnit(r.unit); if(!COMPARISON_UNITS.includes(u)) return;
+    let k=comparisonPeriodKey(r.date||r.callDate,mode); if(!k||k==='نامشخص') return;
+    bucket(k)[u].success++;
+  });
+  (surv||[]).forEach((r,idx)=>{
+    let u=comparisonUnit(r.unit); if(!COMPARISON_UNITS.includes(u)) return;
+    let k=comparisonPeriodKey(r.date||r.callDate,mode); if(!k||k==='نامشخص') return;
+    let b=bucket(k)[u];
+    if(comparisonIsReturnedRow(r)) b.returned++;
+    b.capital+=comparisonRowCapital(r);
+  });
+  let periods=comparisonContinuousPeriods(Object.keys(buckets),mode);
+  // Keep a continuous time axis; missing periods are explicitly represented as zero.
+  periods=periods.slice(mode==='monthly'?-18:-24);
+  periods.forEach(k=>bucket(k));
+  let series={};
+  COMPARISON_UNITS.forEach(u=>{
+    series[u]=periods.map(k=>{
+      let b=buckets[k][u], success=b.success||0, returned=b.returned||0;
+      if(metric==='rate') return success?(returned/success)*100:0;
+      return returned?(b.capital/returned)/1e9:0;
+    });
+  });
+  return {periods,series,buckets};
+}
+function comparisonSmoothPath(points){
+  if(!points.length) return '';
+  if(points.length===1) return `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+  let d=`M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+  const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+  for(let i=0;i<points.length-1;i++){
+    let p0=points[i-1]||points[i], p1=points[i], p2=points[i+1], p3=points[i+2]||p2;
+    let cp1x=p1.x+(p2.x-p0.x)/6;
+    let cp2x=p2.x-(p3.x-p1.x)/6;
+    let rawCp1y=p1.y+(p2.y-p0.y)/6;
+    let rawCp2y=p2.y-(p3.y-p1.y)/6;
+    // Bound-preserving smoothing: keep Bezier controls inside the endpoint range.
+    // This prevents visual overshoot below zero (or above a local peak) while retaining a smooth curve.
+    let segMinY=Math.min(p1.y,p2.y), segMaxY=Math.max(p1.y,p2.y);
+    let cp1y=clamp(rawCp1y,segMinY,segMaxY);
+    let cp2y=clamp(rawCp2y,segMinY,segMaxY);
+    cp1x=clamp(cp1x,p1.x,p2.x);
+    cp2x=clamp(cp2x,p1.x,p2.x);
+    d+=` C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)}, ${cp2x.toFixed(1)} ${cp2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+  }
+  return d;
+}
+
+window.COMPARISON_SERIES_VISIBILITY=window.COMPARISON_SERIES_VISIBILITY||{};
+function comparisonSeriesVisible(chartId,unit){
+  let state=window.COMPARISON_SERIES_VISIBILITY[chartId];
+  return !state || state[unit]!==false;
+}
+function toggleComparisonSeries(chartId,unitEncoded){
+  let unit=decodeURIComponent(unitEncoded||'');
+  if(!COMPARISON_UNITS.includes(unit)) return;
+  let state=window.COMPARISON_SERIES_VISIBILITY[chartId]||{};
+  COMPARISON_UNITS.forEach(u=>{if(state[u]===undefined) state[u]=true});
+  let visible=COMPARISON_UNITS.filter(u=>state[u]!==false);
+  // حداقل یک سری همیشه روی نمودار باقی بماند.
+  if(state[unit]!==false && visible.length<=1) return;
+  state[unit]=state[unit]===false;
+  window.COMPARISON_SERIES_VISIBILITY[chartId]=state;
+  renderUnitComparison();
+}
+function closeComparisonPointDetail(chartId){
+  let el=document.getElementById(chartId+'Detail');
+  if(el) el.innerHTML='';
+}
+function showComparisonPointDetail(chartId,unitEncoded,periodEncoded,metric,mode,success,returned,capital,value){
+  let unit=decodeURIComponent(unitEncoded||''), period=decodeURIComponent(periodEncoded||'');
+  let el=document.getElementById(chartId+'Detail');
+  if(!el) return;
+  success=Number(success)||0; returned=Number(returned)||0; capital=Number(capital)||0; value=Number(value)||0;
+  let periodLabel=mode==='monthly'?period:trendFullLabel(period);
+  let metricTitle=metric==='rate'?'نرخ برگشت مشتری':'سرانه سرمایه بازگشته';
+  let metricValue=metric==='rate'?`${value.toFixed(1)}%`:comparisonMoneyRial(returned?capital/returned:0);
+  el.innerHTML=`<div class="comparisonDetailPanel"><div class="comparisonDetailHead"><span>${esc(unit)} — ${esc(periodLabel)}</span><button type="button" onclick="closeComparisonPointDetail('${chartId}')" aria-label="بستن جزئیات">×</button></div><div class="comparisonDetailGrid"><div class="comparisonDetailItem"><span class="k">${metricTitle}</span><span class="v">${metricValue}</span></div><div class="comparisonDetailItem"><span class="k">تعداد مشتری برگشته</span><span class="v">${fmt(returned)}</span></div><div class="comparisonDetailItem"><span class="k">تعداد تماس موفق</span><span class="v">${fmt(success)}</span></div><div class="comparisonDetailItem"><span class="k">سرمایه برگشته</span><span class="v">${comparisonMoneyRial(capital)}</span></div></div></div>`;
+}
+function applyComparisonPointGlobalFilter(unitEncoded,periodEncoded,mode){
+  let unit=decodeURIComponent(unitEncoded||''), period=decodeURIComponent(periodEncoded||'');
+  if(!COMPARISON_UNITS.includes(unit) || !period) return;
+
+  let unitState=MULTI_STATE['fUnit'];
+  if(unitState){
+    unitState.selected.clear();
+    let matched=unitState.options.find(v=>norm(v)===norm(unit)) || unit;
+    unitState.selected.add(matched);
+    renderMulti('fUnit',false);
+  }
+
+  let from='', to='';
+  if(mode==='monthly'){
+    let m=period.match(/^(\d{4})\/(\d{2})$/);
+    if(m){
+      let y=m[1], mo=Number(m[2]);
+      let last=mo<=6?31:(mo<=11?30:29);
+      from=`${y}/${String(mo).padStart(2,'0')}/01`;
+      to=`${y}/${String(mo).padStart(2,'0')}/${String(last).padStart(2,'0')}`;
+    }
+  }else{
+    let parts=period.split(' تا ').map(x=>jalaliClean(x)||String(x||'').trim());
+    if(parts.length>=2){from=parts[0];to=parts[1];}
+  }
+  if(!from||!to) return;
+
+  let minS=jalaliSerial(COMPARISON_START_DATE), fromS=jalaliSerial(from);
+  if(minS!=null && (fromS==null || fromS<minS)) from=COMPARISON_START_DATE;
+
+  if($('fFrom')) $('fFrom').value=from;
+  if($('fTo')) $('fTo').value=to;
+  window.COMPARISON_POINT_UNIT_FILTER=unit;
+  refreshTopicOptionsByCurrentFilters();
+  render();
+}
+function comparisonTrendChart(id,data,metric,mode){
+  let el=$(id); if(!el) return;
+  let visibleUnits=COMPARISON_UNITS.filter(u=>comparisonSeriesVisible(id,u));
+  let values=[];
+  visibleUnits.forEach(u=>(data.series[u]||[]).forEach(v=>{if(v!=null&&Number.isFinite(v))values.push(v)}));
+  if(!data.periods.length){setHTML(id,'<div class="empty">داده‌ای برای نمایش وجود ندارد</div>');return;}
+  if(!values.length) values=[0];
+  let W=940,H=320,P={l:72,r:28,t:25,b:82};
+  let max=Math.max(...values,metric==='rate'?1:.001);
+  if(metric==='rate') max=Math.max(5,Math.ceil(max/5)*5);
+  else max=Math.max(.05,Math.ceil(max*20)/20);
+  let xAt=i=>P.l+i*(W-P.l-P.r)/Math.max(1,data.periods.length-1);
+  let yAt=v=>H-P.b-(Number(v)||0)/max*(H-P.t-P.b);
+  let grid=[0,.25,.5,.75,1].map(g=>{
+    let y=H-P.b-g*(H-P.t-P.b), val=max*g;
+    let txt=metric==='rate'?`${val.toFixed(val%1?1:0)}%`:val.toFixed(val<1?2:1);
+    return `<line class="gridLine" x1="${P.l}" y1="${y}" x2="${W-P.r}" y2="${y}"/><text class="axisText" x="${P.l-10}" y="${y+4}" text-anchor="end">${txt}</text>`;
+  }).join('');
+  let tickIdx=trendTickIndices(data.periods.length,8);
+  let labels=tickIdx.map(i=>{
+    let k=data.periods[i], label=mode==='monthly'?k:trendFullLabel(k), parts=label.includes(' – ')?label.split(' – '):[label,''];
+    return `<text class="axisText" x="${xAt(i)}" y="${H-38}" text-anchor="middle" direction="ltr" unicode-bidi="bidi-override"><tspan x="${xAt(i)}" dy="0">${esc(parts[0])}</tspan>${parts[1]?`<tspan x="${xAt(i)}" dy="12">${esc(parts[1])}</tspan>`:''}</text>`;
+  }).join('');
+  let lines='';
+  visibleUnits.forEach(u=>{
+    let vals=data.series[u]||[], color=COMPARISON_COLORS[u];
+    let points=vals.map((v,i)=>({x:xAt(i),y:yAt(Number.isFinite(v)?v:0),v:Number.isFinite(v)?v:0,i}));
+    let d=comparisonSmoothPath(points);
+    lines+=`<path d="${d}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+    points.forEach(p=>{
+      let v=p.v, i=p.i, k=data.periods[i], b=data.buckets[k][u];
+      let display=metric==='rate'?`${v.toFixed(1)}%`:`${v.toFixed(3)} میلیارد ریال`;
+      let detail=metric==='rate'
+        ? (b.success?`${b.returned} رکورد بازگشت ÷ ${b.success} تماس موفق`:'در این بازه تماس موفقی ثبت نشده؛ مقدار صفر نمایش داده شده است')
+        : (b.returned?`${comparisonMoneyBillion(b.capital,2)} میلیارد ریال ÷ ${b.returned} مشتری برگشته`:'در این بازه مشتری برگشته‌ای ثبت نشده؛ مقدار صفر نمایش داده شده است');
+      let ue=encodeURIComponent(u), ke=encodeURIComponent(k);
+      lines+=`<circle class="comparisonPoint" cx="${p.x}" cy="${p.y}" r="3.6" fill="${color}" stroke="#fff" stroke-width="1.2" tabindex="0" role="button" aria-label="فیلتر داشبورد برای ${esc(u)} ${esc(mode==='monthly'?k:trendFullLabel(k))}" onclick="applyComparisonPointGlobalFilter('${ue}','${ke}','${mode}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onmousemove="showTip(event,'${esc(u)}<br>${mode==='monthly'?'ماه':'هفته'}: <span style=&quot;direction:ltr;display:inline-block&quot;>${esc(mode==='monthly'?k:trendFullLabel(k))}</span><br><b>${esc(display)}</b><br><span style=&quot;font-size:10px&quot;>${esc(detail)}</span><br><span style=&quot;font-size:10px;color:#D4EDFC&quot;>برای فیلتر کل داشبورد کلیک کنید</span>')" onmouseleave="hideTip()"/>`;
+    });
+  });
+  let legend=`<div class="comparisonLegend">${COMPARISON_UNITS.map(u=>{let on=comparisonSeriesVisible(id,u);return `<span class="${on?'':'isOff'}" role="button" tabindex="0" aria-pressed="${on?'true':'false'}" onclick="toggleComparisonSeries('${id}','${encodeURIComponent(u)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" title="کلیک برای ${on?'مخفی کردن':'نمایش'}"><i style="background:${COMPARISON_COLORS[u]}"></i>${esc(u)}</span>`}).join('')}</div>`;
+  let hint=`<div class="comparisonChartHint">روی نام هر واحد کلیک کنید تا خط آن مخفی/نمایش داده شود؛ روی نقاط برای فیلتر کل داشبورد کلیک کنید.</div>`;
+  let axisTitle=metric==='rate'?'درصد نرخ جذب':'میلیارد ریال به ازای مشتری برگشته';
+  setHTML(id,`${legend}${hint}<svg class="svg fillSvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet"><line class="axis" x1="${P.l}" y1="${H-P.b}" x2="${W-P.r}" y2="${H-P.b}"/>${grid}${labels}${lines}<text class="axisText" x="18" y="${(P.t+H-P.b)/2}" text-anchor="middle" transform="rotate(-90 18 ${(P.t+H-P.b)/2})">${axisTitle}</text></svg><div id="${id}Detail"></div>`);
+}
+function renderUnitComparison(){
+  if(!$('unitComparisonKpis')) return;
+  // Comparison always keeps both units visible; the global unit filter is ignored only in this tab.
+  // Date, cluster, 80% transfer, survey goal, topic, destination broker and chart-driven filters remain active.
+  let calls=comparisonFilterCalls();
+  let surv=comparisonFilterSurveys();
+  let stats=comparisonStats(calls,surv);
+  setHTML('unitComparisonKpis',comparisonKpisHTML(stats));
+  let rateMode=($('captureRateMode')&&$('captureRateMode').value)||'monthly';
+  let perMode=($('capturePerCapitaMode')&&$('capturePerCapitaMode').value)||'monthly';
+  comparisonTrendChart('captureRateTrend',comparisonTrendData(calls,surv,rateMode,'rate'),'rate',rateMode);
+  comparisonTrendChart('capturePerCapitaTrend',comparisonTrendData(calls,surv,perMode,'perCapita'),'perCapita',perMode);
+}
+
 function render(){let calls=filterCalls(),surv=filterSurveys(),survKpi=filterSurveys({ignoreQuestion:true}),gifts=filterGifts();let alignedGifts=giftRowsInSurveyUniverse(gifts,survKpi);let answered=answeredUsersFromCalls(calls), completed=new Set(survKpi.map(r=>norm(r.surveyId)).filter(x=>x&&x!='نامشخص')).size, returned=returnedCountByBroughtCapital(survKpi), users=rawExitUsersFromCalls(calls), success=calls.filter(r=>r.success).length;let last=[...calls.map(r=>r.date),...surv.map(r=>r.date),...gifts.map(r=>r.date)].filter(Boolean).sort().at(-1)||'-';if($('lastData')) $('lastData').textContent=last;if($('rowInfo')) $('rowInfo').textContent=`تماس: ${fmt(calls.length)} | کاربران خارج‌شده یونیک نرمال‌شده ستون H: ${fmt(users)} | منبع تماس خروجی: gid=0 | نظرسنجی: ${fmt(surv.length)} | پاسخ‌داده از تماس خروجی Result=پاسخ داد: ${fmt(answered)} | شناسه یونیک نظرسنجی ستون B: ${fmt(completed)} | مشتری بازگشته طبق وضعیت بازگشت/آورده: ${fmt(returned)} | اعتبار هدیه هم‌راستا با نظرسنجی: ${fmt(alignedGifts.length)}`;setHTML('exitKpis',kpiHTML([{v:fmt(users),l:'تعداد کاربران خارج شده'},{v:fmt(answered),l:'تعداد کاربر پاسخ داده'},{v:fmt(completed),l:'تعداد نظرسنجی تکمیل شده'},{v:fmt(returned),l:'تعداد مشتریان بازگشته',info:RETURNED_CUSTOMER_INFO},{v:pct(completed,users),l:'نرخ نظرسنجی تکمیل شده به کل کاربران',d:'تعداد نظرسنجی تکمیل‌شده ÷ تعداد کاربران خارج‌شده'},{v:pct(returned,users),l:'نرخ مشتریان بازگشته به کل کاربران',d:'تعداد مشتریان بازگشته ÷ تعداد کاربران خارج‌شده'}]));renderGoalByClusterChart(surv);rootTable('rootTable',surv);lineChart('exitTrend',uniqueExitUsersByWeek(calls));let clusterCalls=filterCallsForClusterCharts();clusterDonut('clusterAll',countBy(clusterCalls,'cluster'));clusterDonut('clusterSuccess',countBy(clusterCalls.filter(r=>r.success),'cluster'));stacked('brokerByCluster',surv.filter(r=>effectiveBrokerTags(r).length),'destBroker');rankStackedChart('cashIssue',countTagsByField(surv,'cashIssue'));renderTopicTrend('topReasonTrend',surv);let pivot={};calls.forEach(r=>{let d=norm(r.changeDate||r.date);if(!d||d==='نامشخص')return;pivot[d]=pivot[d]||{};{let c=effectiveCluster(r);pivot[d][c]=(pivot[d][c]||0)+1}});let prow=Object.entries(pivot).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,o])=>({date:d,total:Object.values(o).reduce((a,b)=>a+b,0),...o}));table('clusterDateTable',[[ 'تاریخ تغییر ناظر',r=>norm(r.date)==='نامشخص'?'-':r.date],[ 'خوشه ۱',r=>r['1']||'-'],[ 'خوشه ۲',r=>r['2']||'-'],[ 'خوشه ۳',r=>r['3']||'-'],[ 'خوشه ۴',r=>r['4']||'-'],[ 'خوشه ۵',r=>r['5']||'-'],[ 'خوشه ۶',r=>r['6']||'-'],[ 'جمع',r=>r.total||'-']],prow,80);table('uiComments',[['تاریخ','date'],['شرح نظر','q8']],surv.filter(r=>norm(r.q8) && norm(r.q8)!='نامشخص'),60);donut('unpopularSystem',countBy(surv.filter(r=>norm(r.unpopularSystem)&&norm(r.unpopularSystem)!='نامشخص'),'unpopularSystem'));rankStackedChart('uiReasons',countTagsByField(surv,'uiTags') && Object.keys(countTagsByField(surv,'uiTags')).length ? countTagsByField(surv,'uiTags') : countBy(surv,'q8'));table('allComments',[['موضوع','topic'],['شرح نظر','text']],surveyCommentRows(surv),180);barChart('avgDelayByRing',avgDelayByRingObj(calls),'روز');
+renderUnitComparison();
 // offers
 let offerCalls=offerStartCalls(calls),
     offerSurv=offerStartSurveys(surv),
@@ -2370,10 +2804,11 @@ let offerCalls=offerStartCalls(calls),
     offerUsers=uniqueOfferCallCustomers(offerCalls),
     // تعداد پاسخ داده آفرها: تماس خروجی، ستون Result=L، فقط از ۱۴۰۴/۰۶/۲۲ به بعد
     offerAnswered=answeredUsersFromCalls(offerCalls),
-    // تعداد تماس موفق آفرها: تماس خروجی، ستون ResultType=M، فقط از ۱۴۰۴/۰۶/۲۲ به بعد، CCMS Code یونیک
-    offerSuccess=successfulUsersFromCalls(offerCalls),
+    // v162 - تعداد تماس موفق آفرها دقیقاً از همان جامعه تماس مشترک گزارش واحدها محاسبه می‌شود؛ بدون یونیک‌سازی.
+    offerSuccess=sharedSuccessfulCallRows().length,
     offerCompleted=new Set(offerSurv.map(r=>norm(r.surveyId)).filter(x=>x&&x!='نامشخص')).size,
-    offerReturned=returnedCountByBroughtCapital(offerSurv);
+    // گزارش آفرها: تعداد بازگشت بر مبنای ردیف‌های معتبر است و یونیک نمی‌شود.
+    offerReturned=returnedRowCountForOffers(offerSurv);
 let offered=offerSurv.filter(r=>splitTags(r.offerTags).length),
     returnedWithOffer=offered.filter(r=>(Number(r.broughtCapital)||0)>0),
     // تعداد مشتری آفر گرفته: نظرسنجی، ستون آفرهای ارائه‌شده، CCMS Code یونیک
@@ -2401,7 +2836,7 @@ barChart('returnedOfferTags',countReturnedCustomerOfferTags(offerSurv),'تعدا
 returnedCapitalComboChart('avgCapitalByReturn',weeklyReturnedByType(offerSurvCapital));
 weeklyExitTrendChart('weeklyExitTrend',weeklyExitTrendData(offerCalls));
 weeklyCapitalFlowChart('weeklyCapitalFlow',weeklyCapitalFlowData(offerCalls));}
-function setTab(t){activeTab=t;document.querySelectorAll('.tabs').forEach(x=>x.classList.remove('active'));$(t).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab==t))}document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));['fFrom','fTo'].forEach(id=>{let e=$(id);if(e)e.addEventListener('change',()=>{refreshTopicOptionsByCurrentFilters();render()})});['goalGroupMode'].forEach(id=>{let el=document.getElementById(id);if(el)el.addEventListener('change',render)});$('reset').onclick=()=>{Object.values(MULTI_STATE).forEach(st=>st.selected.clear());Object.keys(MULTI_STATE).forEach(id=>renderMulti(id,false));CHART_FILTERS=[];CHART_FILTER_CACHE={};window.CAPITAL_FLOW_FILTER=null;window.GIFT_PACKAGE_MODE='offered';window.TREND_TOPIC_MANUAL=false;renderChartFilterChip();$('fFrom').value='';$('fTo').value='';refreshTopicOptionsByCurrentFilters();render()};
+function setTab(t){activeTab=t;document.querySelectorAll('.tabs').forEach(x=>x.classList.remove('active'));$(t).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab==t))}document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));['fFrom','fTo'].forEach(id=>{let e=$(id);if(e)e.addEventListener('change',()=>{refreshTopicOptionsByCurrentFilters();render()})});['goalGroupMode'].forEach(id=>{let el=document.getElementById(id);if(el)el.addEventListener('change',render)});$('reset').onclick=()=>{Object.values(MULTI_STATE).forEach(st=>st.selected.clear());Object.keys(MULTI_STATE).forEach(id=>renderMulti(id,false));CHART_FILTERS=[];CHART_FILTER_CACHE={};window.CAPITAL_FLOW_FILTER=null;window.GIFT_PACKAGE_MODE='offered';window.TREND_TOPIC_MANUAL=false;window.COMPARISON_POINT_UNIT_FILTER=null;if($('captureRateMode'))$('captureRateMode').value='monthly';if($('capturePerCapitaMode'))$('capturePerCapitaMode').value='monthly';renderChartFilterChip();$('fFrom').value='';$('fTo').value='';refreshTopicOptionsByCurrentFilters();render()};
 function latinDigits(v){
   return norm(v).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
 }
@@ -2492,10 +2927,13 @@ function pick(row,includes, fallback=''){
   for(const inc of includes){let k=keys.find(x=>norm(x).includes(inc)); if(k && norm(row[k])!='نامشخص') return row[k];}
   return fallback;
 }
-function gvizJsonp(sheetName,gid){
-  // تلاش اول از لینک Published Google Sheet انجام می‌شود؛
-  // چون بعضی وقت‌ها endpoint بر اساس Spreadsheet ID خام روی فایل HTML خطای دسترسی/لود می‌دهد.
-  const publishedBase=(DATA&&DATA.sheetBase?String(DATA.sheetBase):'').replace(/\/pub.*$/,'/gviz/tq').replace(/\/pub$/,'/gviz/tq');
+function gvizJsonp(sheetName,gid,range='A:ZZ',headers='1'){
+  // Published URL باید ثابت بماند؛ DATA بعد از بارگذاری زنده با Spreadsheet ID جایگزین می‌شود.
+  // اگر از DATA جاری استفاده کنیم، چک‌های دوره‌ای وضعیت داشبورد ممکن است آدرس اشتباه بسازند.
+  const publishedSource=(BACKUP_DATA&&BACKUP_DATA.sheetBase?String(BACKUP_DATA.sheetBase):(DATA&&DATA.sheetBase?String(DATA.sheetBase):''));
+  const publishedBase=publishedSource.includes('/d/e/')
+    ? publishedSource.replace(/\/pub.*$/,'/gviz/tq').replace(/\/pub$/,'/gviz/tq')
+    : '';
   const privateBase=`https://docs.google.com/spreadsheets/d/${LIVE_SHEET_ID}/gviz/tq`;
   const bases=[publishedBase, privateBase].filter(Boolean);
   let lastErr=null;
@@ -2503,11 +2941,22 @@ function gvizJsonp(sheetName,gid){
     const cb='__gs_cb_'+Math.random().toString(36).slice(2);
     let done=false, script;
     const cleanup=()=>{try{delete window[cb]}catch(e){}; if(script&&script.parentNode) script.parentNode.removeChild(script); clearTimeout(timer)};
-    window[cb]=res=>{done=true; cleanup(); resolve(res)};
+    window[cb]=res=>{
+      done=true;
+      cleanup();
+      // Google gviz برای sheet ناموجود/غیرقابل دسترس گاهی HTTP موفق ولی status:error برمی‌گرداند.
+      // در این حالت باید reject کنیم تا fallback بعدی (Spreadsheet ID اصلی) امتحان شود.
+      if(!res || res.status==='error' || !res.table){
+        const msg=(res&&Array.isArray(res.errors)&&res.errors[0]&&(res.errors[0].detailed_message||res.errors[0].message)) || 'Google Sheet query returned an error';
+        reject(new Error(String(msg)));
+        return;
+      }
+      resolve(res);
+    };
     const url=new URL(base);
     url.searchParams.set('tqx',`out:json;responseHandler:${cb}`);
-    url.searchParams.set('headers','1');
-    url.searchParams.set('range','A:ZZ');
+    url.searchParams.set('headers',String(headers));
+    url.searchParams.set('range',range||'A:ZZ');
     url.searchParams.set('tq','select *');
     url.searchParams.set('_cb',Date.now().toString());
     if(gid) url.searchParams.set('gid',gid); else if(sheetName) url.searchParams.set('sheet',sheetName);
@@ -2577,6 +3026,8 @@ function normalizeSurveys(rows){
       offerTags:norm(r.__col16||pick(r,['۱۴. در تماس به مشتری چه آفری دادید؟','14. در تماس به مشتری چه آفری دادید؟','در تماس به مشتری چه آفری دادید؟','آفرهای ارائه شده'])||r.__colAG||r.__col32),
       returnStatus:norm(r.__colAH||r.__col33||pick(r,['وضعیت بازگشت'])),
       returned:isReturnedStatus(r.__colAH||r.__col33||pick(r,['وضعیت بازگشت'])),
+      // فیلد اختصاصی تب مقایسه: ستون AI = وضعیت بازگشت مشتری (بدون تغییر منطق تب‌های قبلی)
+      comparisonReturnStatus:norm(r.__colAI||r.__col34||pick(r,['وضعیت بازگشت مشتری','وضعیت بازگشت'])),
       rootCause:norm(pick(r,['تحلیل ریشه ای','تحلیل ریشه‌ای'])||r.__colAM||r.__col38),
       // مبالغ نمودار «نتایج هفتگی سرمایه بازگشته» باید دقیقاً از ستون‌های ثابت شیت خوانده شوند:
       // AJ = دارایی ناظر زده، AK = مبلغ آورده (R)، AL = جمع کل دارایی آورده
@@ -2636,7 +3087,7 @@ function showLoadError(message){
   DATA={calls:[],surveys:[],gifts:[],tags:[],sheetBase:`https://docs.google.com/spreadsheets/d/${LIVE_SHEET_ID}`};
   if(stamp) stamp.innerHTML=`آخرین تاریخ دیتای بارگذاری‌شده: <b id="lastData">-</b><br>منبع: <b style="color:#C9000E">خطا در اتصال به Google Sheet</b><br><span style="font-size:12px;color:#C9000E">${esc(message||'خطای نامشخص')}</span><br><span style="font-size:11px;color:#667085">تلاش با Published URL و Spreadsheet ID انجام شد.</span>`;
   if(rowInfo) rowInfo.textContent='داشبورد باز شد، اما Google Sheet خوانده نشد.';
-  ['exitKpis','offerKpis','giftKpis','rootTable','clusterDateTable','uiComments','allComments','returnedOfferTable'].forEach(id=>{
+  ['exitKpis','offerKpis','giftKpis','unitComparisonKpis','rootTable','clusterDateTable','uiComments','allComments','returnedOfferTable'].forEach(id=>{
     const el=document.getElementById(id);
     if(el) el.innerHTML='<div class="empty">داده‌ای برای نمایش وجود ندارد؛ Google Sheet خوانده نشد.</div>';
   });
@@ -2721,7 +3172,137 @@ function applyDashboardData(live,sourceLabel){
   render();
   setTab(activeTab||'exit');
 }
+
+
+// v148 - robust dashboard update-status control from exact sheet "انلاین بودن داشبورد", cell B2.
+const DASHBOARD_STATUS_SHEET='انلاین بودن داشبورد';
+let DASHBOARD_STATUS_TIMER=null;
+function ensureDashboardUpdateWarning(){
+  let el=document.getElementById('dashboardUpdateWarning');
+  if(el) return el;
+  el=document.createElement('div');
+  el.id='dashboardUpdateWarning';
+  el.className='dashboardUpdateWarning';
+  el.setAttribute('role','status');
+  el.setAttribute('aria-live','polite');
+  const top=document.querySelector('.executiveTop');
+  if(top && top.parentNode) top.insertAdjacentElement('afterend',el);
+  else { const main=document.querySelector('.main'); if(main) main.insertAdjacentElement('afterbegin',el); }
+  return el;
+}
+function setDashboardUpdateWarning(active){
+  const el=ensureDashboardUpdateWarning();
+  if(!el) return;
+  el.classList.remove('readError');
+  if(active){
+    el.innerHTML='<span class="updateWarningIcon">!</span><span>داشبورد در حال به‌روزرسانی است؛ ممکن است داده‌های نمایش‌داده‌شده موقتاً دقیق یا کامل نباشند.</span>';
+    el.classList.add('active');
+    el.setAttribute('aria-hidden','false');
+  }else{
+    el.classList.remove('active');
+    el.setAttribute('aria-hidden','true');
+  }
+}
+function setDashboardStatusReadError(message){
+  const el=ensureDashboardUpdateWarning();
+  if(!el) return;
+  el.classList.remove('active');
+  el.classList.add('readError');
+  el.innerHTML='<span class="updateWarningIcon">!</span><span>وضعیت به‌روزرسانی داشبورد از سلول B2 تب «انلاین بودن داشبورد» قابل خواندن نیست.</span>';
+  el.setAttribute('aria-hidden','false');
+  el.title=String(message||'');
+}
+function parseDashboardStatusValue(value){
+  if(value===true) return {valid:true,active:true,raw:value};
+  if(value===false) return {valid:true,active:false,raw:value};
+  if(value===1) return {valid:true,active:true,raw:value};
+  if(value===0) return {valid:true,active:false,raw:value};
+  const x=String(value??'').trim().toLowerCase();
+  if(['true','1','yes','on','checked','بله','فعال','تیک'].includes(x)) return {valid:true,active:true,raw:value};
+  if(['false','0','no','off','unchecked','خیر','غیرفعال','غیر فعال'].includes(x)) return {valid:true,active:false,raw:value};
+  return {valid:false,active:false,raw:value};
+}
+function gvizJsonpDirect(base,sheetName,range='B2',headers='0'){
+  return new Promise((resolve,reject)=>{
+    const cb='__status_cb_'+Math.random().toString(36).slice(2);
+    let done=false,script,timer;
+    const cleanup=()=>{try{delete window[cb]}catch(e){};if(script&&script.parentNode)script.parentNode.removeChild(script);if(timer)clearTimeout(timer)};
+    window[cb]=res=>{
+      done=true;cleanup();
+      if(!res || res.status==='error' || !res.table){
+        const msg=(res&&Array.isArray(res.errors)&&res.errors[0]&&(res.errors[0].detailed_message||res.errors[0].message))||'Google Sheet status query error';
+        reject(new Error(String(msg)));return;
+      }
+      resolve(res);
+    };
+    const url=new URL(base);
+    url.searchParams.set('tqx',`out:json;responseHandler:${cb}`);
+    url.searchParams.set('headers',String(headers));
+    url.searchParams.set('range',range);
+    url.searchParams.set('tq','select *');
+    url.searchParams.set('sheet',sheetName);
+    url.searchParams.set('_status_cb',Date.now().toString());
+    script=document.createElement('script');
+    script.src=url.toString();
+    script.onerror=()=>{if(done)return;cleanup();reject(new Error('status sheet request failed'))};
+    timer=setTimeout(()=>{if(done)return;cleanup();reject(new Error('status sheet request timeout'))},12000);
+    document.head.appendChild(script);
+  });
+}
+function extractDashboardStatusCell(res){
+  const rows=res&&res.table&&Array.isArray(res.table.rows)?res.table.rows:[];
+  if(!rows.length) return {found:false,raw:null};
+  const row=rows[0];
+  const cell=row&&Array.isArray(row.c)?row.c[0]:null;
+  if(!cell) return {found:false,raw:null};
+  // برای Checkbox مقدار v معمولاً Boolean است؛ f فقط fallback است.
+  const raw=(cell.v!==undefined&&cell.v!==null)?cell.v:cell.f;
+  return {found:true,raw};
+}
+async function checkDashboardUpdateStatus(){
+  const privateBase=`https://docs.google.com/spreadsheets/d/${LIVE_SHEET_ID}/gviz/tq`;
+  const publishedSource=(BACKUP_DATA&&BACKUP_DATA.sheetBase?String(BACKUP_DATA.sheetBase):'');
+  const publishedBase=publishedSource.includes('/d/e/')?publishedSource.replace(/\/pub.*$/,'/gviz/tq').replace(/\/pub$/,'/gviz/tq'):'';
+  // مهم: اول Spreadsheet اصلی. Published URL ممکن است برای تب publishنشده، بدون خطا تب دیگری برگرداند.
+  const attempts=[
+    {kind:'private',base:privateBase,sheet:DASHBOARD_STATUS_SHEET},
+    ...(publishedBase?[{kind:'published',base:publishedBase,sheet:DASHBOARD_STATUS_SHEET}]:[])
+  ];
+  let lastErr=null;
+  for(const a of attempts){
+    try{
+      const res=await gvizJsonpDirect(a.base,a.sheet,'B2','0');
+      const cell=extractDashboardStatusCell(res);
+      if(!cell.found) throw new Error(`${a.kind}: B2 was empty/not returned`);
+      const parsed=parseDashboardStatusValue(cell.raw);
+      // اگر B2 متن نامرتبط باشد، Published احتمالاً تب اشتباه را برگردانده؛ معتبر حسابش نکن.
+      if(!parsed.valid) throw new Error(`${a.kind}: B2 returned unexpected value: ${String(cell.raw)}`);
+      setDashboardUpdateWarning(parsed.active);
+      window.__dashboardStatusDebug={ok:true,source:a.kind,sheet:a.sheet,raw:cell.raw,active:parsed.active,checkedAt:new Date().toISOString()};
+      return parsed.active;
+    }catch(err){
+      lastErr=err;
+    }
+  }
+  console.warn('Dashboard update-status check failed:',lastErr);
+  window.__dashboardStatusDebug={ok:false,sheet:DASHBOARD_STATUS_SHEET,error:String(lastErr&&lastErr.message||lastErr||'unknown'),checkedAt:new Date().toISOString()};
+  setDashboardStatusReadError(lastErr&&lastErr.message);
+  return false;
+}
+function startDashboardStatusWatch(){
+  ensureDashboardUpdateWarning();
+  checkDashboardUpdateStatus();
+  if(DASHBOARD_STATUS_TIMER) clearInterval(DASHBOARD_STATUS_TIMER);
+  DASHBOARD_STATUS_TIMER=setInterval(checkDashboardUpdateStatus,30000);
+  if(!document.__dashboardStatusVisibilityBound){
+    document.__dashboardStatusVisibilityBound=true;
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden) checkDashboardUpdateStatus()});
+    window.addEventListener('focus',()=>checkDashboardUpdateStatus());
+  }
+}
+
 async function boot(){
+  startDashboardStatusWatch();
   const stamp=document.querySelector('.stamp');
   const rowInfo=document.getElementById('rowInfo');
   initDatePickers();
@@ -2750,7 +3331,7 @@ async function boot(){
   }
 }
 
-window.__dashboardVersion="v116_unique_analysis_root_table_direct_edit";
+window.__dashboardVersion="v160_offer_success_calls_not_unique";
 boot();
 </script>
 <div id="versionModal" class="versionModalOverlay" aria-hidden="true" onclick="if(event.target===this){closeVersionModal()}">
